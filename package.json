@@ -1,0 +1,33 @@
+{
+  "name": "book-my-stay",
+  "version": "1.0.0",
+  "description": "A web application for browsing, booking and managing hotel stays with a simple UI",
+  "keywords": [
+    "booking",
+    "hotel",
+    "reservation"
+  ],
+  "homepage": "https://github.com/manishsharma-dev/book-my-stay#readme",
+  "bugs": {
+    "url": "https://github.com/manishsharma-dev/book-my-stay/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manishsharma-dev/book-my-stay.git"
+  },
+  "license": "ISC",
+  "author": "Manish",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
